@@ -306,11 +306,20 @@ if page == "Disease prediction":
             original = ImageOps.exif_transpose(original).convert("RGB")
             if original.width < 32 or original.height < 32:
                 raise ValueError("Image is too small. Upload an image at least 32 × 32 pixels.")
-            st.image(
-                original,
-                caption=f"Validated input • {original.width} × {original.height} px",
-                width="stretch",
-            )
+            # Display uploaded image using embedded Base64 PNG
+input_png = base64.b64encode(
+    image_to_png_bytes(original)
+).decode("utf-8")
+
+st.markdown(
+    f'<img src="data:image/png;base64,{input_png}" '
+    'style="width:100%; height:auto; border-radius:10px;" />',
+    unsafe_allow_html=True
+)
+
+st.caption(
+    f"Validated input • {original.width} × {original.height} px"
+)
             st.success("Image file is valid and can be processed.")
         except (UnidentifiedImageError, OSError, ValueError) as exc:
             st.error(f"Invalid image input: {exc}")
