@@ -354,35 +354,46 @@ if page == "Disease prediction":
                             )
                             overlay, heat_image = render_gradcam(rgb, cam)
 
-                        # Convert every preview to PNG bytes before sending it
-                        # to Streamlit. This avoids PIL/frontend serialization issues.
-                        original_png = image_to_png_bytes(rgb)
-                        heatmap_png = image_to_png_bytes(heat_image)
-                        overlay_png = image_to_png_bytes(overlay)
+                                         # Convert images to PNG and encode as Base64
+                        original_png = base64.b64encode(
+                            image_to_png_bytes(rgb)
+                        ).decode("utf-8")
 
-                        st.write("Grad-CAM images generated successfully.")
+                        heatmap_png = base64.b64encode(
+                            image_to_png_bytes(heat_image)
+                        ).decode("utf-8")
+
+                        overlay_png = base64.b64encode(
+                            image_to_png_bytes(overlay)
+                        ).decode("utf-8")
+
+                        st.success("Grad-CAM images generated successfully.")
+
                         c1, c2, c3 = st.columns(3)
+
                         with c1:
-                            st.image(
-                                original_png,
-                                caption="Original leaf",
-                                width="stretch",
-                                output_format="PNG",
+                            st.markdown(
+                                f'<img src="data:image/png;base64,{original_png}" '
+                                'style="width:100%;"/>',
+                                unsafe_allow_html=True
                             )
+                            st.caption("Original leaf")
+
                         with c2:
-                            st.image(
-                                heatmap_png,
-                                caption=f"Grad-CAM heatmap • {layer_name}",
-                                width="stretch",
-                                output_format="PNG",
+                            st.markdown(
+                                f'<img src="data:image/png;base64,{heatmap_png}" '
+                                'style="width:100%;"/>',
+                                unsafe_allow_html=True
                             )
+                            st.caption(f"Grad-CAM heatmap • {layer_name}")
+
                         with c3:
-                            st.image(
-                                overlay_png,
-                                caption="Overlay",
-                                width="stretch",
-                                output_format="PNG",
+                            st.markdown(
+                                f'<img src="data:image/png;base64,{overlay_png}" '
+                                'style="width:100%;"/>',
+                                unsafe_allow_html=True
                             )
+                            st.caption("Overlay")
                         st.caption(
                             f"Explanation generated for predicted class: {CLASS_NAMES[grad_class]}. "
                             "Highlighted regions indicate image areas that influenced the selected "
