@@ -1,0 +1,12 @@
+class,train,validation,test
+Banded Chlorosis,329,71,71
+Brown Spot,1205,259,258
+BrownRust,220,47,47
+Dried,240,52,51
+Grassy shoot,242,52,52
+Healthy,301,64,65
+Pokkah Boeng,208,44,45
+Sett Rot,456,98,98
+Smut,221,48,47
+Viral Disease,464,99,100
+Yellow Leaf,836,179,179

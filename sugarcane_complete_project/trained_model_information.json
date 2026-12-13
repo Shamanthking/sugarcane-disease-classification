@@ -1,0 +1,50 @@
+{
+  "EfficientNetB0": {
+    "keras_model_file": "EfficientNetB0.keras",
+    "tflite_model_file": "EfficientNetB0.tflite",
+    "parameter_count": 4063662,
+    "input_shape": [
+      null,
+      224,
+      224,
+      3
+    ],
+    "output_shape": [
+      null,
+      11
+    ],
+    "class_count": 11
+  },
+  "MobileNetV2": {
+    "keras_model_file": "MobileNetV2.keras",
+    "tflite_model_file": "MobileNetV2.tflite",
+    "parameter_count": 2272075,
+    "input_shape": [
+      null,
+      224,
+      224,
+      3
+    ],
+    "output_shape": [
+      null,
+      11
+    ],
+    "class_count": 11
+  },
+  "MobileNetV3Large": {
+    "keras_model_file": "MobileNetV3Large.keras",
+    "tflite_model_file": "MobileNetV3Large.tflite",
+    "parameter_count": 3006923,
+    "input_shape": [
+      null,
+      224,
+      224,
+      3
+    ],
+    "output_shape": [
+      null,
+      11
+    ],
+    "class_count": 11
+  }
+}

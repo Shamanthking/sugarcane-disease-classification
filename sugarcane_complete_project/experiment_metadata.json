@@ -1,0 +1,38 @@
+{
+  "dataset_id": "Project-AgML/sugarcane_leaf_disease_classification",
+  "image_size": 224,
+  "class_names": [
+    "Banded Chlorosis",
+    "Brown Spot",
+    "BrownRust",
+    "Dried",
+    "Grassy shoot",
+    "Healthy",
+    "Pokkah Boeng",
+    "Sett Rot",
+    "Smut",
+    "Viral Disease",
+    "Yellow Leaf"
+  ],
+  "seed": 42,
+  "split": {
+    "train": 4722,
+    "validation": 1013,
+    "test": 1013
+  },
+  "models": [
+    "EfficientNetB0",
+    "MobileNetV2",
+    "MobileNetV3Large"
+  ],
+  "ensemble": {
+    "method": "validation-optimized weighted soft voting",
+    "weights": {
+      "EfficientNetB0": 0.30000000000000004,
+      "MobileNetV2": 0.5,
+      "MobileNetV3Large": 0.19999999999999996
+    }
+  },
+  "stacking": "Logistic Regression trained on held-out validation predictions",
+  "input_contract": "RGB float32 [0,255], shape (224,224,3)"
+}

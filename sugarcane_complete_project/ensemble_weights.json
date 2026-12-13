@@ -1,0 +1,13 @@
+{
+  "models": [
+    "EfficientNetB0",
+    "MobileNetV2",
+    "MobileNetV3Large"
+  ],
+  "weights": [
+    0.30000000000000004,
+    0.5,
+    0.19999999999999996
+  ],
+  "validation_macro_f1": 0.8784029864779608
+}

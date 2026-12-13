@@ -1,0 +1,138 @@
+[
+  {
+    "file": "EDA_class_distribution.csv",
+    "size_bytes": 429
+  },
+  {
+    "file": "EDA_dataset_and_preprocessing_summary.json",
+    "size_bytes": 699
+  },
+  {
+    "file": "EDA_image_dimensions.csv",
+    "size_bytes": 107755
+  },
+  {
+    "file": "EDA_train_validation_test_class_counts.csv",
+    "size_bytes": 262
+  },
+  {
+    "file": "EfficientNetB0/best.keras",
+    "size_bytes": 33543199
+  },
+  {
+    "file": "EfficientNetB0.keras",
+    "size_bytes": 33534282
+  },
+  {
+    "file": "EfficientNetB0.tflite",
+    "size_bytes": 4584880
+  },
+  {
+    "file": "EfficientNetB0_history.json",
+    "size_bytes": 2231
+  },
+  {
+    "file": "FINAL_test_model_comparison.csv",
+    "size_bytes": 1569
+  },
+  {
+    "file": "MobileNetV2/best.keras",
+    "size_bytes": 23122715
+  },
+  {
+    "file": "MobileNetV2.keras",
+    "size_bytes": 23116869
+  },
+  {
+    "file": "MobileNetV2.tflite",
+    "size_bytes": 2541784
+  },
+  {
+    "file": "MobileNetV2_history.json",
+    "size_bytes": 2230
+  },
+  {
+    "file": "MobileNetV3Large/best.keras",
+    "size_bytes": 29424935
+  },
+  {
+    "file": "MobileNetV3Large.keras",
+    "size_bytes": 29417868
+  },
+  {
+    "file": "MobileNetV3Large.tflite",
+    "size_bytes": 3317520
+  },
+  {
+    "file": "MobileNetV3Large_history.json",
+    "size_bytes": 2238
+  },
+  {
+    "file": "confusion_matrix_EfficientNetB0.png",
+    "size_bytes": 140444
+  },
+  {
+    "file": "confusion_matrix_Equal_soft_voting.png",
+    "size_bytes": 137171
+  },
+  {
+    "file": "confusion_matrix_Hard_voting.png",
+    "size_bytes": 136911
+  },
+  {
+    "file": "confusion_matrix_Logistic_Regression_stacking.png",
+    "size_bytes": 138942
+  },
+  {
+    "file": "confusion_matrix_MobileNetV2.png",
+    "size_bytes": 136451
+  },
+  {
+    "file": "confusion_matrix_MobileNetV3Large.png",
+    "size_bytes": 139246
+  },
+  {
+    "file": "confusion_matrix_Weighted_soft_voting.png",
+    "size_bytes": 137532
+  },
+  {
+    "file": "ensemble_weights.json",
+    "size_bytes": 208
+  },
+  {
+    "file": "experiment_metadata.json",
+    "size_bytes": 848
+  },
+  {
+    "file": "labels.json",
+    "size_bytes": 175
+  },
+  {
+    "file": "model_size_latency.csv",
+    "size_bytes": 397
+  },
+  {
+    "file": "stacking_logistic_regression.joblib",
+    "size_bytes": 5169
+  },
+  {
+    "file": "trained_model_information.json",
+    "size_bytes": 896
+  },
+  {
+    "file": "validation_all_methods.csv",
+    "size_bytes": 1582
+  },
+  {
+    "file": "validation_individual_metrics.csv",
+    "size_bytes": 743
+  },
+  {
+    "file": "weighted_ensemble_error_analysis.csv",
+    "size_bytes": 4515
+  },
+  {
+    "file": "weighted_ensemble_per_class_report.csv",
+    "size_bytes": 988
+  }
+]

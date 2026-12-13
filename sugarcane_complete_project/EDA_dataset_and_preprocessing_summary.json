@@ -1,0 +1,32 @@
+{
+  "dataset_id": "Project-AgML/sugarcane_leaf_disease_classification",
+  "raw_records": 6748,
+  "decoded_images": 6748,
+  "decode_failures": 0,
+  "duplicate_hash_groups": 1051,
+  "duplicate_excess_images": 1053,
+  "image_size": [
+    224,
+    224,
+    3
+  ],
+  "num_classes": 11,
+  "class_names": [
+    "Banded Chlorosis",
+    "Brown Spot",
+    "BrownRust",
+    "Dried",
+    "Grassy shoot",
+    "Healthy",
+    "Pokkah Boeng",
+    "Sett Rot",
+    "Smut",
+    "Viral Disease",
+    "Yellow Leaf"
+  ],
+  "train_images": 4722,
+  "validation_images": 1013,
+  "test_images": 1013,
+  "split_seed": 42,
+  "preprocessing": "RGB resized to 224x224; model-specific preprocessing embedded in each Keras model"
+}

@@ -1,0 +1,109 @@
+test_array_index,true_id,true_class,predicted_id,predicted_class,confidence
+374,3,Dried,10,Yellow Leaf,0.9576345
+55,8,Smut,9,Viral Disease,0.8798132
+126,1,Brown Spot,0,Banded Chlorosis,0.8727019
+211,8,Smut,9,Viral Disease,0.87139016
+243,3,Dried,10,Yellow Leaf,0.86519474
+517,9,Viral Disease,5,Healthy,0.85394967
+779,3,Dried,10,Yellow Leaf,0.84969884
+378,8,Smut,9,Viral Disease,0.84749436
+82,5,Healthy,9,Viral Disease,0.8467435
+298,5,Healthy,9,Viral Disease,0.8380223
+461,8,Smut,10,Yellow Leaf,0.8125829
+94,10,Yellow Leaf,9,Viral Disease,0.80023146
+194,1,Brown Spot,9,Viral Disease,0.7983279
+799,1,Brown Spot,3,Dried,0.79832417
+960,1,Brown Spot,0,Banded Chlorosis,0.7549702
+926,6,Pokkah Boeng,8,Smut,0.74672854
+120,3,Dried,10,Yellow Leaf,0.7404858
+44,3,Dried,10,Yellow Leaf,0.7240402
+376,6,Pokkah Boeng,8,Smut,0.71534324
+357,10,Yellow Leaf,9,Viral Disease,0.70917827
+955,0,Banded Chlorosis,2,BrownRust,0.69497126
+828,3,Dried,10,Yellow Leaf,0.6799073
+348,2,BrownRust,10,Yellow Leaf,0.67191696
+406,0,Banded Chlorosis,2,BrownRust,0.6644442
+450,8,Smut,10,Yellow Leaf,0.6622004
+951,6,Pokkah Boeng,8,Smut,0.65906537
+682,3,Dried,10,Yellow Leaf,0.65098286
+805,8,Smut,10,Yellow Leaf,0.6461304
+282,0,Banded Chlorosis,10,Yellow Leaf,0.6444218
+537,9,Viral Disease,8,Smut,0.63535976
+677,5,Healthy,9,Viral Disease,0.6344524
+703,8,Smut,6,Pokkah Boeng,0.6275454
+679,9,Viral Disease,8,Smut,0.62602067
+409,3,Dried,10,Yellow Leaf,0.6257131
+241,2,BrownRust,0,Banded Chlorosis,0.62518615
+448,8,Smut,6,Pokkah Boeng,0.6243694
+603,0,Banded Chlorosis,1,Brown Spot,0.615782
+451,2,BrownRust,9,Viral Disease,0.6093177
+591,9,Viral Disease,0,Banded Chlorosis,0.60698116
+781,1,Brown Spot,2,BrownRust,0.5945575
+689,9,Viral Disease,1,Brown Spot,0.5940255
+498,2,BrownRust,9,Viral Disease,0.5931404
+675,9,Viral Disease,0,Banded Chlorosis,0.5866506
+349,6,Pokkah Boeng,8,Smut,0.58463115
+401,6,Pokkah Boeng,8,Smut,0.5810548
+647,8,Smut,9,Viral Disease,0.5672214
+130,8,Smut,4,Grassy shoot,0.56341875
+957,3,Dried,10,Yellow Leaf,0.56281716
+65,9,Viral Disease,0,Banded Chlorosis,0.5607021
+950,2,BrownRust,9,Viral Disease,0.5540411
+405,8,Smut,9,Viral Disease,0.5440134
+52,6,Pokkah Boeng,8,Smut,0.5436201
+691,6,Pokkah Boeng,8,Smut,0.5400408
+361,2,BrownRust,0,Banded Chlorosis,0.5399053
+893,10,Yellow Leaf,1,Brown Spot,0.5349556
+236,10,Yellow Leaf,0,Banded Chlorosis,0.53128254
+796,8,Smut,6,Pokkah Boeng,0.52945334
+350,2,BrownRust,9,Viral Disease,0.5285392
+101,1,Brown Spot,0,Banded Chlorosis,0.5266545
+743,8,Smut,10,Yellow Leaf,0.52474385
+759,6,Pokkah Boeng,8,Smut,0.52230966
+713,3,Dried,10,Yellow Leaf,0.5171312
+300,9,Viral Disease,8,Smut,0.5163271
+385,10,Yellow Leaf,1,Brown Spot,0.5069784
+31,10,Yellow Leaf,9,Viral Disease,0.5063632
+525,10,Yellow Leaf,9,Viral Disease,0.5063632
+582,10,Yellow Leaf,0,Banded Chlorosis,0.50138265
+141,1,Brown Spot,2,BrownRust,0.49998945
+8,2,BrownRust,0,Banded Chlorosis,0.49909794
+226,10,Yellow Leaf,2,BrownRust,0.49819207
+672,1,Brown Spot,10,Yellow Leaf,0.49575856
+337,10,Yellow Leaf,1,Brown Spot,0.49047348
+614,10,Yellow Leaf,1,Brown Spot,0.48696893
+753,2,BrownRust,0,Banded Chlorosis,0.48689282
+288,0,Banded Chlorosis,2,BrownRust,0.48261684
+474,10,Yellow Leaf,1,Brown Spot,0.48144698
+616,10,Yellow Leaf,1,Brown Spot,0.4796094
+216,9,Viral Disease,8,Smut,0.47830725
+149,10,Yellow Leaf,1,Brown Spot,0.47760352
+596,1,Brown Spot,9,Viral Disease,0.4746038
+364,9,Viral Disease,10,Yellow Leaf,0.4642981
+710,0,Banded Chlorosis,2,BrownRust,0.46384627
+4,1,Brown Spot,2,BrownRust,0.46257925
+749,9,Viral Disease,10,Yellow Leaf,0.45524377
+1002,1,Brown Spot,2,BrownRust,0.45244214
+974,0,Banded Chlorosis,10,Yellow Leaf,0.44547704
+601,1,Brown Spot,0,Banded Chlorosis,0.4402411
+587,1,Brown Spot,2,BrownRust,0.43765113
+59,6,Pokkah Boeng,8,Smut,0.43729156
+43,2,BrownRust,0,Banded Chlorosis,0.43621665
+595,1,Brown Spot,2,BrownRust,0.43379173
+142,2,BrownRust,9,Viral Disease,0.43207827
+235,8,Smut,6,Pokkah Boeng,0.42085713
+770,9,Viral Disease,0,Banded Chlorosis,0.41303968
+987,10,Yellow Leaf,0,Banded Chlorosis,0.4100239
+40,8,Smut,2,BrownRust,0.40530515
+204,8,Smut,10,Yellow Leaf,0.39502805
+278,10,Yellow Leaf,0,Banded Chlorosis,0.3937184
+827,2,BrownRust,0,Banded Chlorosis,0.3931256
+289,6,Pokkah Boeng,2,BrownRust,0.38425967
+504,4,Grassy shoot,2,BrownRust,0.3677282
+99,9,Viral Disease,0,Banded Chlorosis,0.36432856
+373,6,Pokkah Boeng,8,Smut,0.35082874
+814,6,Pokkah Boeng,8,Smut,0.34363836
+599,6,Pokkah Boeng,8,Smut,0.31279406
+178,8,Smut,10,Yellow Leaf,0.29851547
+203,0,Banded Chlorosis,2,BrownRust,0.29775426
+394,8,Smut,10,Yellow Leaf,0.2967576
