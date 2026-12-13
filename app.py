@@ -1,5 +1,6 @@
 import io
 import json
+import base64
 from pathlib import Path
 
 import numpy as np
